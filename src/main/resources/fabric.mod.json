@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "alpha-grass",
+	"version": "${version}",
+	"name": "Alpha Grass",
+	"description": "This is a mod that just gets rid of color on grass WOW!",
+	"authors": [
+		"Neurons"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/alpha-grass/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.neurons.alphagrass.AlphaGrass"
+		],
+        "client": [
+          "net.neurons.alphagrass.AlphaGrassClient"
+        ],
+		"fabric-datagen": [
+			"net.neurons.alphagrass.AlphaGrassDataGenerator"
+		]
+	},
+	"mixins": [
+		"alpha-grass.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
